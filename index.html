@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devadathan B | Student developer from India</title>
+<meta name="description" content="Devadathan B is a student developer from India, building two apps: Ofika, an office app for phones, and RepVerse, push-up games you play with friends.">
+<link rel="canonical" href="https://devadathanbijunath.github.io/">
+<link rel="icon" href="/favicon.png">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Devadathan B">
+<meta property="og:description" content="Student developer from India, building Ofika and RepVerse.">
+<meta property="og:url" content="https://devadathanbijunath.github.io/">
+<meta property="og:image" content="https://devadathanbijunath.github.io/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Devadathan B in glass letters. Student developer from India, building two apps for Google Play.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Devadathan B","alternateName":["Devadathan Bijunath","DevadathanBijunath"],"description":"Student developer from India building Ofika and RepVerse.","url":"https://devadathanbijunath.github.io/","image":"https://devadathanbijunath.github.io/img/devadathan-b.png","sameAs":["https://github.com/DevadathanBijunath"]}}
+</script>
+<meta name="theme-color" content="#07080c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+<canvas id="letters" aria-hidden="true"></canvas>
+<nav aria-label="Main"><a href="#work">Projects</a><a href="#about">About</a><a href="https://github.com/DevadathanBijunath">GitHub</a></nav>
+<div id="name"><h1>Devadathan B</h1></div>
+<div class="under">
+<p>Student developer from India, building two apps for Google Play.</p>
+<p class="play"><span id="hint"></span> <button type="button" id="sound">Sound on</button></p>
+</div>
+</header>
+<main>
+
+<section id="work">
+<div class="stage"><div class="side">
+<article data-r="0.465">
+<h2><img src="img/ofika-icon.webp" width="72" height="72" alt="">Ofika</h2>
+<p class="lead">Office apps are too cluttered, so I'm building a simpler one.</p>
+<p class="long">Documents, spreadsheets, slides and PDFs in one app. It opens the Word, Excel and PowerPoint files people send you, works without an account, and keeps your files on your phone.</p>
+<p class="status">In closed testing. Coming to Google Play.</p>
+<ul><li data-shot="img/ofika-document.webp"><b>Documents</b> <span>Real pages, with the tools at the bottom where your thumb is.</span></li><li data-shot="img/ofika-sheet.webp"><b>Spreadsheets</b> <span>Formulas, charts and Excel files.</span></li><li data-shot="img/ofika-slides.webp"><b>Slides</b> <span>Make them, then present from your phone.</span></li><li data-shot="img/ofika-library.webp"><b>Library</b> <span>Everything you have open or saved, in one place.</span></li><li data-shot="img/ofika-pdf.webp"><b>PDFs</b> <span>Edit, sign, merge and shrink.</span></li><li data-shot="img/ofika-scan.webp"><b>Scanner</b> <span>Paper, ID cards and books, straightened and cleaned up.</span></li></ul>
+</article>
+<article data-r="0.572">
+<h2><img src="img/repverse-icon.webp" width="72" height="72" alt="">RepVerse</h2>
+<p class="lead">I wanted a push-up counter you could play with friends.</p>
+<p class="long">Put your phone on the floor and the camera counts your reps. Race two to four friends live, or fight monsters where every push-up is a strike. It's set in old Japan because I grew up watching anime and love the culture.</p>
+<p class="status">Coming to Google Play. <a href="https://repverse.pages.dev">See RepVerse</a></p>
+<ul><li data-shot="img/repverse-fights.webp"><b>Fights</b> <span>Every push-up is a strike.</span></li><li data-shot="img/repverse-friends.webp"><b>Live rounds</b> <span>Whoever does the most push-ups wins.</span></li><li data-shot="img/repverse-counting.webp"><b>Counting</b> <span>The camera counts every rep for you.</span></li><li data-shot="img/repverse-leaderboard.webp"><b>Leaderboard</b> <span>The top player each week gets the poster.</span></li><li data-shot="img/repverse-calls.webp"><b>Friends</b> <span>Call a friend straight into a round.</span></li><li data-shot="img/repverse-shop.webp"><b>Shop</b> <span>Earn coins by training and dress your ninja.</span></li></ul>
+</article>
+</div></div>
+<div class="others">
+<div><h3>Weak devices study</h3><p>Can old laptops and phones help train AI? They can, if you combine their work the right way.</p><a href="https://github.com/DevadathanBijunath/weak-devices-llm-training">Read the study</a></div>
+<div><h3>Sarathi</h3><p>A small helper for the Mac that does what you type. Free and open source.</p><a href="https://github.com/DevadathanBijunath/sarathi">See the code</a></div>
+<div><h3>Nutrivana</h3><p>An AI for small farms, with two teammates. Still in progress.</p></div>
+</div>
+</section>
+<section id="race"><div class="copy"><h2>Race the ninja</h2><p id="fight" role="status">A quick taste of RepVerse. First to 15 push-ups wins. Press the button once for each one.</p><div class="act"><button id="rep" class="btn" type="button">Start the race</button></div></div>
+<div class="arena">
+<div class="scores"><p><b>You</b><output id="mine">0</output></p><p><b>Ninja</b><output id="his">0</output></p></div>
+<div id="fighters" aria-hidden="true"></div>
+</div></section>
+<section id="about">
+<h2>About me</h2>
+<p class="big">I started coding at 13, building small websites and interactive games. Now I'm making apps that people can actually use.</p>
+<div class="foot"><p>I got 99% in Class 10 (ICSE 2026) and was school valedictorian.</p>
+<a class="chip" rel="me" href="https://github.com/DevadathanBijunath">See my GitHub</a></div>
+</section>
+</main>
+<footer><a href="credits.html">Credits</a></footer>
+<script src="glass.js" defer></script><script src="name.js" defer></script><script src="work.js" defer></script><script src="play.js" defer></script>
+</body>
+</html>
