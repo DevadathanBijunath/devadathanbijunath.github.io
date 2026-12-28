@@ -61,3 +61,16 @@ li{grid-template-columns:1fr}
 #about{background:linear-gradient(67deg,transparent 60%,#a9c4f21a 78%,#a9c4f240 88.6%,#f2f7ff 89%,transparent 89.5%),linear-gradient(67deg,transparent 8%,#26365c99 43.8%,transparent 44%),#07080c}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* The pages for each app */
+.app{background:linear-gradient(67deg,transparent 60%,#a9c4f21a 76%,#a9c4f24d 84%,#f2f7ff 84.15%,transparent 84.4%) 0 0/100% 760px no-repeat,linear-gradient(67deg,transparent 10%,#26365c99 40%,transparent 40.1%) 0 0/100% 760px no-repeat,#07080c;color:#fff;position:relative}
+.app::before{content:"";position:absolute;inset:500px 0 auto;height:262px;background:linear-gradient(#07080c00,#07080c);pointer-events:none}
+.app nav a{white-space:nowrap}.first{width:min(330px,100%);justify-self:center}.app main>h2,.shots{grid-column:1/-1}
+.app main{position:relative;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;padding:130px var(--pad) 90px;display:grid;gap:clamp(28px,4vw,54px)}
+.app h1{margin:0;display:flex;align-items:center;gap:.28em;font-size:clamp(48px,6vw,92px);line-height:1.05;font-weight:600;letter-spacing:-.03em}.app h1 img{width:.95em;height:.95em;border-radius:22%;box-shadow:0 0 0 1px #ffffff40}
+.app h2{font-size:clamp(28px,2.6vw,40px);margin-top:20px}
+.intro{display:grid;gap:20px;max-width:44em}.intro p{color:#dbe2f0;max-width:36em}.intro .big{color:#fff;font-size:clamp(26px,3vw,44px);max-width:20em}
+.shots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(24px,3.4vw,48px) clamp(16px,2.6vw,36px)}
+figure{margin:0;display:grid;gap:14px;align-content:start}figure img{display:block;width:100%;height:auto;border-radius:clamp(18px,2vw,28px);box-shadow:0 0 0 1px #ffffff2e,0 0 0 6px #1f2430,0 30px 50px -24px #000}
+figcaption{font-size:16px;line-height:1.45;color:#c3cbdb}figcaption b{display:block;color:#fff;font-weight:600}
+@media(max-width:860px){.app main{grid-template-columns:minmax(0,1fr);padding-top:110px}.first{width:min(270px,76%)}.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.app nav a{padding:12px 10px}}
